@@ -1,5 +1,5 @@
 Links to our pipeline status:  
-[pipeline.pdf](/docs/CI-CD-Pipeline-Phase-1-Status.pdf)
+[pipeline.pdf](https://github.com/cse110-sp21-group10/cse110-sp21-group10/docs/CI-CD-Pipeline-Phase-1-Status.pdf)
 
 Video demo of our pipeline:  
 [[/docs/pipeline-demo.mp4]]
