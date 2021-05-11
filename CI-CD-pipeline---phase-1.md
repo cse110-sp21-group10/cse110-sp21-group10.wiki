@@ -1,11 +1,8 @@
-Flowchart of process:
+Links to our pipeline status:  
+[pipeline.pdf](/docs/CI-CD-Pipeline-Phase-1-Status.pdf)
 
-[[/docs/flowchart.jpg]]
-
-Demo:
-
+Video demo of our pipeline:  
 [[/docs/pipeline-demo.mp4]]
 
-Status:
-
-[[/docs/CI-CD-Pipeline-Phase-1-Status.pdf]]
+Flowchart of process:  
+[[/docs/flowchart.jpg]]
