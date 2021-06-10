@@ -24,4 +24,4 @@ Important Links:
 
 [Final Public Video]
 
-[Final Private Video]
+[Final Private Video](https://youtu.be/jhNIVRSKZSo)
