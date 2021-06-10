@@ -8,13 +8,17 @@ Important Links:
 
 [Group Intro Video](https://youtu.be/TEGurr5URH4)
 
-[Onboarding Document](https://github.com/cse110-sp21-group10/cse110-sp21-group10/wiki/Onboarding)
-
 [Team Page](https://github.com/cse110-sp21-group10/cse110-sp21-group10/wiki/Team-Page)
 
 [Team Contract](https://github.com/cse110-sp21-group10/cse110-sp21-group10/blob/main/admin/misc/rules.md)
 
+[Onboarding Document](https://github.com/cse110-sp21-group10/cse110-sp21-group10/wiki/Onboarding)
+
 [Meetings](https://github.com/cse110-sp21-group10/cse110-sp21-group10/tree/main/admin/meetings)
+
+[Architectural Design Records (ADRs)](https://github.com/cse110-sp21-group10/cse110-sp21-group10/tree/main/specs/adrs)
+
+[Testing Documentation](https://github.com/cse110-sp21-group10/cse110-sp21-group10/tree/main/specs/testing)
 
 [Code Documentation](https://cse110-sp21-group10.github.io/)
 
