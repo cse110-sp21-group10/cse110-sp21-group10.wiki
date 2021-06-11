@@ -22,6 +22,6 @@ Important Links:
 
 [Code Documentation](https://cse110-sp21-group10.github.io/)
 
-[Final Public Video]
+[Final Public Video](https://youtu.be/vKG24SghsZk)
 
 [Final Private Video](https://youtu.be/jhNIVRSKZSo)
